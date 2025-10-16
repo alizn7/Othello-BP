@@ -1,0 +1,3 @@
+C:/Users/ali-zn/Desktop/c & c++/TAMRIN Q/OTTELLO PROJECT/cmake-build-debug/CMakeFiles/OTTELLO_PROJECT.dir
+C:/Users/ali-zn/Desktop/c & c++/TAMRIN Q/OTTELLO PROJECT/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/ali-zn/Desktop/c & c++/TAMRIN Q/OTTELLO PROJECT/cmake-build-debug/CMakeFiles/rebuild_cache.dir
